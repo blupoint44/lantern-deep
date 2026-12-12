@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lantern Deep — a maze descent</title>
+<meta name="description" content="Lantern Deep: eight timed mazes with keys, doors, spike traps, wraith patrols and a fog-of-war map that fills in as you explore.">
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #0a0d1d; }
+  #game { position: fixed; inset: 0; display: block; touch-action: none; cursor: pointer; }
+  /* Read aloud, never shown: the status line screen readers announce. */
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="Lantern Deep maze game. Move with WASD or arrow keys, or click a tile to walk there. Reach the EXIT portal, collect keys to open coloured doors, avoid spike traps and wraiths, and watch your lantern oil."></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
